@@ -1,0 +1,8 @@
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+.venv/
+*.zip
+PBL2_Report.docx
+screenshots/
+.DS_Store
